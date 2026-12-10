@@ -4485,16 +4485,6 @@
 		)
 		(uuid "ec3b6cdf-e3f7-41b4-97aa-c80b09065eaf")
 	)
-	(text "This decoder operates on rail to rail voltage, therefore the \ninput voltage must represent the voltage we want represented at the Gate of the FETs"
-		(exclude_from_sim no)
-		(at 74.168 159.766 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0d5ed8c5-742b-4674-8cbd-d902c4870f65")
-	)
 	(text "The 10 Ohm resistors model the actual burn wires"
 		(exclude_from_sim no)
 		(at 250.444 103.124 0)
@@ -4515,7 +4505,7 @@
 		)
 		(uuid "76202f2f-6539-41d2-8df6-956068331fe8")
 	)
-	(text "Trace Antennas & SMA Connector for Patch Antenna\n\nPrev Text: Coax Cable to each tape antenna element"
+	(text "Trace Antennas & SMA Connector for Patch Antenna"
 		(exclude_from_sim no)
 		(at 214.122 123.952 0)
 		(effects
@@ -4555,7 +4545,7 @@
 		)
 		(uuid "f3e8e083-9168-436f-a430-04d60aba5978")
 	)
-	(text "2:4 Decoder Circuit"
+	(text "3:8 Decoder Circuit"
 		(exclude_from_sim no)
 		(at 70.104 104.394 0)
 		(effects
@@ -4570,12 +4560,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06ff18aa-adee-4010-8715-76e8bae97b8e")
-	)
-	(junction
-		(at 166.37 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b914c14-49bd-4698-b5e3-2da8516755c3")
 	)
 	(junction
 		(at 255.27 138.59)
@@ -4596,16 +4580,16 @@
 		(uuid "14a5fa50-61e6-4d8b-9650-91e90c9f56a6")
 	)
 	(junction
+		(at 200.66 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15be331a-3ac8-4305-9b89-7d8824d60246")
+	)
+	(junction
 		(at 212.09 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c1fe35b-cd82-4037-8deb-73b4c6b2270d")
-	)
-	(junction
-		(at 218.44 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44032bf9-e3e7-461d-9095-5fab2bb71b7f")
 	)
 	(junction
 		(at -34.29 11.43)
@@ -4620,6 +4604,18 @@
 		(uuid "535f0333-1502-41d4-bb08-e6eabc7965fb")
 	)
 	(junction
+		(at 191.77 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e899f47-daa8-45b1-ac1f-1e791fd86e22")
+	)
+	(junction
+		(at 222.25 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "63273e4c-4d4c-4d8e-89e8-3367925b3dc7")
+	)
+	(junction
 		(at -34.29 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4632,10 +4628,22 @@
 		(uuid "6ba8e59e-e40d-4bc6-ae8c-3371f2dd21d4")
 	)
 	(junction
+		(at 257.81 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fd79e91-fd4d-4b14-830e-0978e49676b5")
+	)
+	(junction
 		(at -160.02 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ffe258a-117e-49a2-aa54-228c1c7d6d11")
+	)
+	(junction
+		(at 166.37 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7745784a-d622-4baa-b908-9e406916edd5")
 	)
 	(junction
 		(at 17.78 132.08)
@@ -4654,18 +4662,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "850d7bff-2856-446c-9de4-4c7540739fe2")
-	)
-	(junction
-		(at 245.11 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a4e18a9-44ef-4f97-a9ef-741822c6692e")
-	)
-	(junction
-		(at 189.23 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "91d8a007-024e-44ec-b2f3-bab04896c2a6")
 	)
 	(junction
 		(at 196.85 139.86)
@@ -4692,6 +4688,12 @@
 		(uuid "a451c1ef-3f8a-47d1-b4c3-f7b2f966caea")
 	)
 	(junction
+		(at 173.99 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac8aa918-6a61-4e53-99d0-94e9feacfdf8")
+	)
+	(junction
 		(at -83.82 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4710,10 +4712,22 @@
 		(uuid "d0efcd22-e81f-4993-bf7d-7c29825425b5")
 	)
 	(junction
+		(at 250.19 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d62bd347-cf20-4603-91d4-1dcd27ef4cd7")
+	)
+	(junction
 		(at 218.44 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d6f7e1c6-8388-4f1d-9369-2ad7012051c2")
+	)
+	(junction
+		(at 229.87 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db878d52-118e-4d07-be47-215f426991b6")
 	)
 	(junction
 		(at -15.24 124.46)
@@ -4764,6 +4778,10 @@
 		(uuid "fd096f62-5faf-4c59-a4e1-576c497faf7d")
 	)
 	(no_connect
+		(at 100.33 127)
+		(uuid "1322e8d9-95d3-4d10-924a-930dfd8eea8b")
+	)
+	(no_connect
 		(at 100.33 132.08)
 		(uuid "1cef502d-4095-45ef-98d4-4f336105749d")
 	)
@@ -4778,10 +4796,6 @@
 	(no_connect
 		(at 100.33 137.16)
 		(uuid "60099355-311c-4972-9f51-aca130432111")
-	)
-	(no_connect
-		(at 100.33 134.62)
-		(uuid "88249fb6-26d1-4217-a2bb-a91324fa1c6e")
 	)
 	(wire
 		(pts
@@ -4832,6 +4846,16 @@
 			(type default)
 		)
 		(uuid "0f4d37de-1b9e-4f7a-887f-f13c083dd8ca")
+	)
+	(wire
+		(pts
+			(xy 250.19 76.2) (xy 252.73 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb5c706-f7c3-44b6-997d-89efd03d9957")
 	)
 	(wire
 		(pts
@@ -4955,7 +4979,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 76.2) (xy 252.73 76.2)
+			(xy 245.11 76.2) (xy 250.19 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5095,7 +5119,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 88.9) (xy 189.23 88.9)
+			(xy 195.58 88.9) (xy 191.77 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5195,16 +5219,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 72.39) (xy 245.11 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4921d131-aab2-4dce-b789-60b723cd49e0")
-	)
-	(wire
-		(pts
 			(xy 255.27 138.59) (xy 255.27 149.86)
 		)
 		(stroke
@@ -5272,16 +5286,6 @@
 			(type default)
 		)
 		(uuid "544c526f-52dc-4050-a623-466e47214c46")
-	)
-	(wire
-		(pts
-			(xy 189.23 82.55) (xy 189.23 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5594d0c2-130c-4a48-8aaf-83a2759db835")
 	)
 	(wire
 		(pts
@@ -5515,6 +5519,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 80.01) (xy 173.99 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85e6b3d7-35f1-4a4f-bb33-17255aa11ac0")
+	)
+	(wire
+		(pts
 			(xy -92.71 144.78) (xy -92.71 137.16)
 		)
 		(stroke
@@ -5522,6 +5536,26 @@
 			(type default)
 		)
 		(uuid "87306ac7-03a8-4be7-a52e-e87a355b094a")
+	)
+	(wire
+		(pts
+			(xy 218.44 71.12) (xy 229.87 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8758cc2d-90e1-4925-aeb9-66c8adbf30b3")
+	)
+	(wire
+		(pts
+			(xy 245.11 68.58) (xy 257.81 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8761e074-9cf4-464a-8a48-66b9958038d6")
 	)
 	(wire
 		(pts
@@ -5665,13 +5699,13 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 57.15) (xy 245.11 64.77)
+			(xy 222.25 78.74) (xy 224.79 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1c7ecfc-6c7d-44a7-9bbd-a42a20bac6df")
+		(uuid "b1f67b1e-a739-4eb9-850c-e318f5e1d106")
 	)
 	(wire
 		(pts
@@ -5682,16 +5716,6 @@
 			(type default)
 		)
 		(uuid "b2aa8189-52dd-4cd0-812e-6da33bb977bd")
-	)
-	(wire
-		(pts
-			(xy 218.44 60.96) (xy 218.44 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b37d7db1-06b7-4013-b0fc-a795ab00c3ff")
 	)
 	(wire
 		(pts
@@ -5745,6 +5769,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 81.28) (xy 200.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb74cd57-a9a9-4ffd-8762-24b4cfdb1bcf")
+	)
+	(wire
+		(pts
 			(xy 43.18 121.92) (xy 44.45 121.92)
 		)
 		(stroke
@@ -5772,6 +5806,16 @@
 			(type default)
 		)
 		(uuid "bd7a7f82-54e5-4f82-9564-dd52035af2cb")
+	)
+	(wire
+		(pts
+			(xy 191.77 88.9) (xy 189.23 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf1a3682-a36f-498d-8499-f5303967207e")
 	)
 	(wire
 		(pts
@@ -5865,16 +5909,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 73.66) (xy 218.44 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca19175e-f222-46cc-949a-0a5e2b8110bc")
-	)
-	(wire
-		(pts
 			(xy 196.85 139.86) (xy 196.85 148.59)
 		)
 		(stroke
@@ -5885,7 +5919,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 78.74) (xy 224.79 78.74)
+			(xy 218.44 78.74) (xy 222.25 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6035,16 +6069,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 76.2) (xy 166.37 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2c756d1-7218-4863-a2ea-34acab2bc72e")
-	)
-	(wire
-		(pts
 			(xy 205.74 88.9) (xy 205.74 95.25)
 		)
 		(stroke
@@ -6062,16 +6086,6 @@
 			(type default)
 		)
 		(uuid "e43b8a66-834b-4eb1-94df-7b67366d0156")
-	)
-	(wire
-		(pts
-			(xy 166.37 53.34) (xy 166.37 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e456532a-01f5-4ec6-9bca-8c94c55b400d")
 	)
 	(wire
 		(pts
@@ -6145,6 +6159,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 53.34) (xy 166.37 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7839c51-23dd-4148-bb4a-9ab09fc97268")
+	)
+	(wire
+		(pts
 			(xy -34.29 39.37) (xy -34.29 30.48)
 		)
 		(stroke
@@ -6152,26 +6176,6 @@
 			(type default)
 		)
 		(uuid "fb87e37c-2606-44cb-8041-77b6ca2a1acd")
-	)
-	(wire
-		(pts
-			(xy 166.37 63.5) (xy 166.37 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fca32a9c-fcb9-4db6-813c-f4e4b288941f")
-	)
-	(wire
-		(pts
-			(xy 189.23 71.12) (xy 189.23 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd30d5e1-7f1b-4bde-acce-4ce636920081")
 	)
 	(wire
 		(pts
@@ -6467,9 +6471,9 @@
 			)
 		)
 	)
-	(global_label "FET1"
+	(global_label "FET3"
 		(shape input)
-		(at 100.33 127 0)
+		(at 100.33 134.62 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6479,7 +6483,7 @@
 		)
 		(uuid "6dc280de-ce96-40c1-91a0-125144dc477c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.7299 127 0)
+			(at 107.7299 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6563,7 +6567,7 @@
 			)
 		)
 	)
-	(global_label "FET3"
+	(global_label "FET4"
 		(shape input)
 		(at 222.25 40.64 0)
 		(fields_autoplaced yes)
@@ -6587,7 +6591,7 @@
 			)
 		)
 	)
-	(global_label "FET4"
+	(global_label "FET3"
 		(shape input)
 		(at 222.25 35.56 0)
 		(fields_autoplaced yes)
@@ -6659,7 +6663,7 @@
 			)
 		)
 	)
-	(global_label "FET3"
+	(global_label "FET2"
 		(shape input)
 		(at 100.33 129.54 0)
 		(fields_autoplaced yes)
@@ -6755,7 +6759,7 @@
 			)
 		)
 	)
-	(global_label "FET2"
+	(global_label "FET1"
 		(shape input)
 		(at 100.33 124.46 0)
 		(fields_autoplaced yes)
@@ -8028,7 +8032,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 166.37 72.39 0)
+		(at 166.37 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8037,8 +8041,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bfc04d5-471b-4b30-8619-b1427a0feb1a")
-		(property "Reference" "R_Pulldown1"
-			(at 152.146 70.104 0)
+		(property "Reference" "R_Pullup1"
+			(at 154.686 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8049,7 +8053,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 160.528 73.406 0)
+			(at 160.528 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8060,7 +8064,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 164.592 72.39 90)
+			(at 164.592 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8071,7 +8075,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 72.39 0)
+			(at 166.37 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8082,7 +8086,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 166.37 72.39 0)
+			(at 166.37 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,7 +8105,7 @@
 		(instances
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
-					(reference "R_Pulldown1")
+					(reference "R_Pullup1")
 					(unit 1)
 				)
 			)
@@ -8670,7 +8674,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 218.44 69.85 0)
+		(at 218.44 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8679,8 +8683,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "287b3b3a-129f-43aa-9efa-8b8abce1d4c0")
-		(property "Reference" "R_Pulldown3"
-			(at 204.724 65.532 0)
+		(property "Reference" "R_Pullup3"
+			(at 219.71 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8691,7 +8695,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 212.344 69.088 0)
+			(at 212.344 74.168 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8702,7 +8706,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 216.662 69.85 90)
+			(at 216.662 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8713,7 +8717,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 69.85 0)
+			(at 218.44 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8724,7 +8728,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 218.44 69.85 0)
+			(at 218.44 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8743,7 +8747,7 @@
 		(instances
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
-					(reference "R_Pulldown3")
+					(reference "R_Pullup3")
 					(unit 1)
 				)
 			)
@@ -10178,7 +10182,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 189.23 78.74 0)
+		(at 189.23 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10187,8 +10191,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d49c075-ffc6-447f-afba-804b10b3e831")
-		(property "Reference" "R_Pulldown2"
-			(at 175.26 77.216 0)
+		(property "Reference" "R_Pullup2"
+			(at 191.008 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10199,7 +10203,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 183.388 80.772 0)
+			(at 183.388 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10210,7 +10214,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 187.452 78.74 90)
+			(at 187.452 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10221,7 +10225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 78.74 0)
+			(at 189.23 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10232,7 +10236,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 189.23 78.74 0)
+			(at 189.23 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10251,7 +10255,7 @@
 		(instances
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
-					(reference "R_Pulldown2")
+					(reference "R_Pullup2")
 					(unit 1)
 				)
 			)
@@ -10499,6 +10503,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 250.19 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "524815c1-1d8c-4c8b-b3b9-ac2761f4e249")
+		(property "Reference" "#PWR012"
+			(at 250.19 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 250.19 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 250.19 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "260362c1-757e-43e4-b81d-0189a4c0f8cf")
+		)
+		(instances
+			(project "turnstileUHF"
+				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 34.29 49.53 0)
 		(unit 1)
@@ -10729,6 +10811,92 @@
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
 					(reference "H8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3401A")
+		(at 257.81 73.66 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55dd733a-603a-4678-9597-1e609a840b53")
+		(property "Reference" "Q4"
+			(at 257.81 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 257.81 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 255.905 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 254 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+			(at 257.81 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ba64ef1-9ee9-4b9d-9b80-5e38a2b8c731")
+		)
+		(pin "2"
+			(uuid "f335ea99-3733-42aa-a2ce-10841d085bee")
+		)
+		(pin "3"
+			(uuid "bd28951c-730f-48aa-9bc0-b05be1f09511")
+		)
+		(instances
+			(project "turnstileUHF"
+				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -11065,92 +11233,6 @@
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
 					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:2N7002")
-		(at 257.81 73.66 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "69f0177c-2384-4d63-a190-4be37a47310f")
-		(property "Reference" "Q4"
-			(at 257.81 80.01 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2N7002"
-			(at 257.81 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 255.905 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 254 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 257.81 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "83f4d52b-e90c-4622-8f5d-635d9af0b729")
-		)
-		(pin "1"
-			(uuid "a4a4c301-88d7-4394-962d-56eee919193a")
-		)
-		(pin "2"
-			(uuid "e5dee5ab-9a6f-4c53-a2e8-234fe20b1135")
-		)
-		(instances
-			(project "turnstileUHF"
-				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
-					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -11933,6 +12015,84 @@
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 222.25 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "780c8547-514c-4bab-abac-120cf3e7ecc0")
+		(property "Reference" "#PWR019"
+			(at 222.25 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 222.25 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 222.25 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e56d03f-1c87-4d9a-b06c-60a1088e2694")
+		)
+		(instances
+			(project "turnstileUHF"
+				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -14239,8 +14399,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 245.11 68.58 0)
+		(lib_id "power:+5V")
+		(at 191.77 88.9 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14248,31 +14408,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a86d8997-337d-40b3-98e3-dfa24a556741")
-		(property "Reference" "R_Pulldown4"
-			(at 231.394 64.262 0)
+		(fields_autoplaced yes)
+		(uuid "a77fbe30-5fe2-4ccf-8bdb-b2637df35465")
+		(property "Reference" "#PWR026"
+			(at 191.77 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 239.014 67.818 0)
+		(property "Value" "+5V"
+			(at 191.77 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 243.332 68.58 90)
+		(property "Footprint" ""
+			(at 191.77 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14283,7 +14443,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 68.58 0)
+			(at 191.77 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 191.77 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fe3260e-3c3c-452b-84cc-c93833e8f5d4")
+		)
+		(instances
+			(project "turnstileUHF"
+				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 245.11 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a86d8997-337d-40b3-98e3-dfa24a556741")
+		(property "Reference" "R_Pullup4"
+			(at 246.888 71.882 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 239.014 71.628 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 243.332 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14294,7 +14532,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 245.11 68.58 0)
+			(at 245.11 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14313,7 +14551,7 @@
 		(instances
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
-					(reference "R_Pulldown4")
+					(reference "R_Pullup4")
 					(unit 1)
 				)
 			)
@@ -16607,6 +16845,84 @@
 			(project "turnstileUHF"
 				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
 					(reference "H23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 166.37 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5ac0fe5-2817-48f5-af64-d4aea6f2080a")
+		(property "Reference" "#PWR062"
+			(at 166.37 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 166.37 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 166.37 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd2a9f98-3337-406a-87ef-02cf17399a92")
+		)
+		(instances
+			(project "turnstileUHF"
+				(path "/bb80e4f3-3333-4302-bfd1-5248f999de56"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
